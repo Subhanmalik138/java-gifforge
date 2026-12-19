@@ -1,0 +1,4 @@
+out/
+*.class
+*.gif
+!examples/*.gif
